@@ -1,0 +1,5 @@
+{
+  "name": "Crop Doctor +",
+  "description": "Leaf disease diagnosis and farmer assistant bot with PDF reporting.",
+  "requestFramePermissions": ["camera"]
+}
